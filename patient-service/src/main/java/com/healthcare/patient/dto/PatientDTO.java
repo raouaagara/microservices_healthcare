@@ -1,14 +1,8 @@
 package com.healthcare.patient.dto;
-
-import com.healthcare.patient.entity.Patient.BloodType;
 import com.healthcare.patient.entity.Patient.PatientStatus;
 import lombok.*;
 import java.time.LocalDate;
-
-@Data
-@Builder
-@NoArgsConstructor
-@AllArgsConstructor
+@Data @NoArgsConstructor @AllArgsConstructor @Builder
 public class PatientDTO {
     private Long id;
     private String firstName;
@@ -19,8 +13,8 @@ public class PatientDTO {
     private LocalDate birthDate;
     private String address;
     private Long doctorId;
-    private PatientStatus status;
-    private BloodType bloodType;
-    private String allergies;
+     private String allergies;
     private String antecedents;
+    private PatientStatus status;
+    
 }

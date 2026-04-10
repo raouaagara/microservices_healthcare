@@ -8,6 +8,4 @@ public interface DoctorRepository extends JpaRepository<Doctor, Long> {
     Optional<Doctor> findByEmail(String email);
     List<Doctor> findBySpeciality(String speciality);
     List<Doctor> findByStatus(Doctor.DoctorStatus status);
-    Optional<Doctor> findByKeycloakId(String keycloakId);
-    
 }

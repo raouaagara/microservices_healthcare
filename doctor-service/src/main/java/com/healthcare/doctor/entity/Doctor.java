@@ -16,6 +16,4 @@ public class Doctor {
     @Column(nullable = false) @Enumerated(EnumType.STRING)
     private DoctorStatus status = DoctorStatus.ACTIVE;
     public enum DoctorStatus { ACTIVE, INACTIVE, ON_LEAVE }
-    @Column(unique = true)
-private String keycloakId;
 }

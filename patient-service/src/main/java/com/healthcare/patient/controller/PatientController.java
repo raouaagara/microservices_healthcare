@@ -21,7 +21,10 @@ public class PatientController {
         return ResponseEntity.ok(patientService.getPatientById(id));
     }
 
-
+    /**
+     * FEIGN endpoint : retourne le patient + son médecin assigné
+     * GET /patients/{id}/doctor
+     */
     @GetMapping("/{id}/doctor")
     public ResponseEntity<PatientWithDoctorDTO> getPatientWithDoctor(@PathVariable Long id) {
         return ResponseEntity.ok(patientService.getPatientWithDoctor(id));
